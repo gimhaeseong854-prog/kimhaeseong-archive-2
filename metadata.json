@@ -1,0 +1,6 @@
+{
+  "name": "클래스 큐엔에이",
+  "description": "구글 시트와 연동되는 수업용 익명 질문 게시판의 실시간 미리보기, Code.gs 및 index.html 코드 패키지, 단계별 배포 가이드를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
